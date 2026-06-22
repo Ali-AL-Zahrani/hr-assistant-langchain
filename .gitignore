@@ -1,0 +1,14 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables (NEVER commit your real keys)
+.env
+
+# OS / editor
+.DS_Store
+.vscode/
